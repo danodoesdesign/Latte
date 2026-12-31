@@ -2,7 +2,7 @@
   <a href="docs/hero.gif">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="docs/hero.gif">
-      <img src="docs/hero.png" width="100%" alt="Simulated brightness drag on an Espresso 17 Pro. The lower indicator follows the knob directly for this demonstration.">
+      <img src="docs/hero.png" width="100%" alt="The Espresso 17 Pro follows the Mac brightness slider up and back down in a simulated display setup.">
     </picture>
   </a>
 </p>
